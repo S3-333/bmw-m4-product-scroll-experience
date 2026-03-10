@@ -1,0 +1,90 @@
+{
+  "sections": [
+    {
+      "id": "1_pantallanegra",
+      "frameCount": 1,
+      "text": "",
+      "position": "center",
+      "size": "medium",
+      "logo": true
+    },
+    {
+      "id": "2_luz",
+      "frameCount": 101,
+      "text": "510 HP de potencia pura",
+      "position": "center",
+      "size": "medium"
+    },
+    {
+      "id": "3_faro",
+      "frameCount": 114,
+      "text": "650 Nm de torque",
+      "position": "right-vertical",
+      "size": "medium"
+    },
+    {
+      "id": "4_trasero",
+      "frameCount": 58,
+      "text": "0–100 km/h en 3.5 segundos",
+      "position": "bottom-right",
+      "size": "medium"
+    },
+    {
+      "id": "5_completo",
+      "frameCount": 154,
+      "text": "Motor 3.0L Twin-Turbo Inline-6",
+      "position": "bottom-center",
+      "size": "small"
+    },
+    {
+      "id": "6_aleron",
+      "frameCount": 58,
+      "text": "Aerodinámica optimizada para alta velocidad",
+      "position": "top-left",
+      "size": "medium"
+    },
+    {
+      "id": "7_farolateral",
+      "frameCount": 86,
+      "text": "Tracción inteligente M xDrive",
+      "position": "left-vertical",
+      "size": "large"
+    },
+    {
+      "id": "8_parrilla",
+      "frameCount": 80,
+      "text": "Entradas de aire para máximo rendimiento",
+      "position": "bottom-left",
+      "size": "medium"
+    },
+    {
+      "id": "9_lateral",
+      "frameCount": 68,
+      "text": "Distribución de peso perfecta 50:50",
+      "position": "right-middle",
+      "size": "small"
+    },
+    {
+      "id": "10_capo",
+      "frameCount": 205,
+      "text": "Motor S58 de alto rendimiento",
+      "position": "bottom-center-very",
+      "size": "small"
+    },
+    {
+      "id": "11_frontal",
+      "frameCount": 93,
+      "text": "Velocidad máxima hasta 290 km/h",
+      "position": "top-right",
+      "size": "medium"
+    },
+    {
+      "id": "12_final",
+      "frameCount": 85,
+      "text": "",
+      "position": "center",
+      "size": "medium",
+      "logo": "end"
+    }
+  ]
+}

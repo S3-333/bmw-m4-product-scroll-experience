@@ -1,0 +1,77 @@
+1_pantallanegra: Logo en el centro, sin texto
+
+2_luz: En el centro, tamaño de letra: Mediana
+
+3_faro: Derecha del todo 3/4 (auto) que ocupe todo el alto pero de ese ultimo 1/4 de la pantalla, tamaño de letra: Diversos tamaños ya que es texto en vertical (utilizar letra capital)
+
+4_trasero: Abajo a la derecha, tamaño de letra: Grande
+
+5_completo: Abajo del todo, 1/4 de abajo, tamaño de letra: Chica
+
+6_aleron: Arriba a la izquierda, tamaño de letra: Grande
+
+7_farolateral: A la izquierda como en el "3_faro" pero al reves, tamaño de letra:  tamaño de letra: Diversos tamaños ya que es texto en vertical (utilizar letra capital)
+
+8_parrilla: Abajo a la izquierda, tamaño de letra:  Chica
+
+9_lateral: Altura media a la derecha, tamaño de letra: Mediana
+
+10_capo: Muy Abajo del todo centro, tamaño de letra: Chica
+ 
+11_frontal: Arriba a la derecha, tamaño de letra: Mediana
+
+12_final: Sin texto y logo al final ultimo freame (que termine como empezó, con el logo en el centro de la pantalla)
+
+
+Texto:
+
+1_pantallanegra
+
+Logo BMW
+(sin texto)
+
+2_luz
+
+510 HP de potencia pura
+
+3_faro (vertical)
+
+650 Nm
+de torque
+
+4_trasero
+
+0–100 km/h en 3.5 segundos
+
+5_completo
+
+Motor 3.0L Twin-Turbo Inline-6
+
+6_aleron
+
+Aerodinámica optimizada para alta velocidad
+
+7_farolateral (vertical)
+
+Tracción inteligente M xDrive
+
+8_parrilla
+
+Entradas de aire para máximo rendimiento
+
+9_lateral
+
+Distribución de peso perfecta 50:50
+
+10_capo
+
+Motor S58 de alto rendimiento
+
+11_frontal
+
+Velocidad máxima hasta 290 km/h
+
+12_final
+
+Logo BMW
+(sin texto)

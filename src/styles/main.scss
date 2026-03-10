@@ -1,0 +1,451 @@
+// Main Styles
+$bg-color: #000;
+$text-color: #fff;
+$accent-color: #e62229; // BMW M Red roughly
+
+// Base Resets
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body,
+html {
+  width: 100%;
+  background-color: $bg-color;
+  color: $text-color;
+  font-family: "Michroma", "Knewave", sans-serif;
+  overflow-x: hidden;
+  overscroll-behavior: none; // Prevent bounce on mac
+  scrollbar-width: none;
+  cursor: none; // Ocultamos el cursor original en todo el sitio
+}
+
+.app-container {
+  cursor: none; // Reforzamos ocultar el cursor
+  position: relative;
+  width: 100%;
+}
+
+* {
+  cursor: none !important; // Deshabilitamos cursor nativo incluso en elementos interactivos
+}
+
+/* Custom Cursor Styling */
+.custom-cursor-dot {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 8px;
+  height: 8px;
+  background-color: white;
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 10000;
+  mix-blend-mode: difference;
+}
+
+.custom-cursor-follower {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 35px;
+  height: 35px;
+  background-color: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 9999;
+  transition: transform 0.1s ease-out;
+}
+
+.section-wrapper {
+  position: relative;
+  width: 100%;
+}
+
+.scroll-section {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  background-color: transparent;
+}
+
+.canvas-wrapper {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+}
+
+.scroll-canvas {
+  display: block;
+}
+
+/* Overlays */
+.section-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 2;
+  pointer-events: none;
+}
+
+.bmw-logo {
+  position: absolute;
+  width: 120px;
+  height: auto;
+}
+
+.central-logo {
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.central-logo-end {
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  transition: opacity 1s ease;
+}
+
+/* Typography styles */
+.section-text-container {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  padding: 4vw;
+  pointer-events: none;
+}
+
+.section-text {
+  color: $text-color;
+  text-shadow:
+    0px 4px 12px rgba(0, 0, 0, 0.9),
+    0px 2px 4px rgba(0, 0, 0, 0.6);
+  display: flex;
+  flex-direction: column;
+  text-transform: uppercase;
+}
+
+/* Sizes */
+.size-small {
+  font-size: 1rem;
+  font-weight: 300;
+  letter-spacing: 0.1em;
+  @media (min-width: 768px) {
+    font-size: 1.2rem;
+  }
+}
+
+.size-medium {
+  font-size: 1.5rem;
+  font-weight: 400;
+  letter-spacing: 0.15em;
+  @media (min-width: 768px) {
+    font-size: 2rem;
+  }
+}
+
+.size-large {
+  font-size: 3rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  @media (min-width: 768px) {
+    font-size: 3rem;
+  }
+}
+
+/* Positions described by user */
+.pos-center {
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.pos-right-vertical {
+  justify-content: flex-end;
+  align-items: center;
+
+  .section-text {
+    position: absolute;
+    writing-mode: vertical-rl;
+    font-family: "Michroma", "Knewave", sans-serif;
+    font-weight: 500;
+
+    @media (min-width: 768px) {
+      font-size: 3.5rem;
+    }
+  }
+}
+
+.pos-left-vertical {
+  justify-content: flex-start;
+  align-items: flex-start;
+  text-align: left;
+
+  .section-text {
+    position: absolute;
+    top: 75%;
+    left: 5%;
+    width: 25%;
+    transform: translateY(-50%);
+    font-family: "Michroma", "Knewave", sans-serif;
+    line-height: 1.2;
+    font-size: 2rem;
+    @media (min-width: 768px) {
+      font-size: 3.5rem;
+    }
+  }
+}
+
+.pos-bottom-right {
+  justify-content: flex-end;
+  align-items: flex-end;
+  text-align: right;
+}
+
+.pos-bottom-center {
+  justify-content: center;
+  align-items: flex-end;
+  text-align: center;
+  padding-bottom: 10vh; /* bottom quarter */
+}
+
+.pos-bottom-center-very {
+  justify-content: center;
+  align-items: end;
+  text-align: center;
+  padding-bottom: 5vh; /* very bottom */
+}
+
+.pos-top-left {
+  justify-content: flex-start;
+  align-items: flex-start;
+  text-align: left;
+}
+
+.pos-bottom-left {
+  justify-content: left;
+  align-items: end;
+}
+
+.pos-right-middle {
+  justify-content: center;
+  align-items: flex-end;
+  text-align: right;
+
+  .section-text {
+    position: absolute;
+    top: 32%;
+    right: 5%;
+    transform: translateY(-50%);
+  }
+}
+
+.pos-top-right {
+  justify-content: flex-start;
+  align-items: flex-end;
+  text-align: right;
+}
+
+/* Mobile responsive padding constraints */
+@media (max-width: 767px) {
+  .pos-right-vertical .section-text,
+  .pos-left-vertical .section-text {
+    width: 50%;
+    top: 80%;
+  }
+
+  .bmw-logo {
+    width: 80px;
+  }
+}
+
+/* ==========================================================================
+   FINAL SECTION STYLES (M4 COMPETITION OUTRO)
+   ========================================================================== */
+
+.final-section {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  background-color: #000;
+}
+
+.final-inner-container {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.final-bg-image {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-size: cover;
+  background-position: center;
+  filter: blur(8px) brightness(0.6);
+  transform: scale(1.1); // Compensar bordes por el blur
+  z-index: 1;
+}
+
+.final-overlay-vignette {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: radial-gradient(
+    circle at center,
+    rgba(0, 0, 0, 0.2) 0%,
+    rgba(0, 0, 0, 0.9) 100%
+  );
+  z-index: 2;
+}
+
+.final-content {
+  position: relative;
+  z-index: 3;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 6rem;
+  width: 100%;
+  max-width: 1400px;
+  padding: 0 5vw;
+
+  @media (max-width: 1024px) {
+    flex-direction: column;
+    gap: 3rem;
+  }
+}
+
+/* Tiras verticales al estilo de la referencia imagen */
+.final-video-wrapper {
+  position: relative;
+  width: 400px;
+  height: 550px;
+  border-radius: 4px;
+  overflow: hidden;
+  box-shadow: 0 40px 100px -20px rgba(0, 0, 0, 0.9);
+  background: #000;
+  border-left: 1px solid rgba(255, 255, 255, 0.05);
+  border-right: 1px solid rgba(255, 255, 255, 0.05);
+
+  @media (max-width: 768px) {
+    width: 280px;
+    height: 380px;
+  }
+}
+
+.final-loop-video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.final-video-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  color: white;
+  pointer-events: none;
+
+  h3 {
+    font-size: 1.2rem;
+    letter-spacing: 0.4em;
+    font-weight: 300;
+    margin-bottom: 0.5rem;
+    text-shadow: 0 0 10px rgba(0, 0, 0, 0.8);
+  }
+
+  h2 {
+    font-size: 3.5rem;
+    font-weight: 700;
+    line-height: 1;
+    text-shadow: 0 0 20px rgba(0, 0, 0, 1);
+
+    @media (max-width: 768px) {
+      font-size: 2.2rem;
+    }
+  }
+
+  
+}
+
+/* Especificaciones minimalistas */
+.final-specs-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 2.5rem;
+  text-align: left;
+  border-left: 1px solid rgba($accent-color, 0.4);
+  padding-left: 2rem;
+
+  @media (max-width: 1024px) {
+    border-left: none;
+    border-top: 1px solid rgba($accent-color, 0.4);
+    padding-left: 0;
+    padding-top: 2rem;
+    text-align: center;
+  }
+}
+
+.spec-row {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+
+  .spec-title {
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    color: rgba(255, 255, 255, 0.5);
+    letter-spacing: 0.2em;
+    font-weight: 300;
+  }
+
+  .spec-value {
+    font-size: 1.4rem;
+    font-weight: 400;
+    color: white;
+    font-family: "Michroma", sans-serif;
+
+    @media (max-width: 768px) {
+      font-size: 1rem;
+    }
+  }
+}
+
+.final-legal {
+  position: absolute;
+  bottom: 2rem;
+  width: 100%;
+  text-align: center;
+  z-index: 3;
+
+  p {
+    font-size: 0.7rem;
+    opacity: 0.4;
+    letter-spacing: 0.3em;
+  }
+}
