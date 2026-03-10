@@ -1,50 +1,71 @@
-# React + TypeScript + Vite
+# BMW M4 Competition - Interactive Scroll Experience
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+An immersive, high-performance web experience showcasing the **BMW M4 Competition (G82)**. This project uses advanced scroll-triggered animations and high-quality image sequences to create a cinematic product reveal.
 
-Currently, two official plugins are available:
+![BMW M4 Preview](public/bmw_final.avif)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Key Features
 
-## Expanding the ESLint configuration
+- **Kinetic Scroll Engine**: Powered by **GSAP** and **ScrollTrigger** for frame-perfect animation synchronization.
+- **Cinematic Transitions**: Custom "Curtain Reveal" transitions between product sections, mimicking high-end automotive configurators.
+- **Dynamic Content**: Responsive typography and specifications that react to scroll progress with staggered animations.
+- **Smooth Navigation**: Integrated **Lenis** for ultra-smooth inertia scrolling across all browsers.
+- **Premium UI/UX**:
+  - **Custom Interactive Cursor**: A dual-layered cursor with inertia and smart hover interactions.
+  - **Blur & Depth**: Real-time background blurs and depth-of-field effects for the final reveal.
+  - **Canvas Video Engine**: High-performance image sequence rendering for liquid-smooth transformations.
 
-If you are developing a production application, we recommend updating the configuration to enable type aware lint rules:
+## 🛠️ Tech Stack
 
-- Configure the top-level `parserOptions` property like this:
+- **Frontend**: React 18 + Vite
+- **Language**: TypeScript
+- **Styles**: Sass (SCSS)
+- **Animation**: GSAP (GreenSock Animation Platform)
+- **Smooth Scroll**: Lenis
+- **Deployment**: Optimized for static hosting
 
-```js
-export default tseslint.config({
-  languageOptions: {
-    // other options...
-    parserOptions: {
-      project: ['./tsconfig.node.json', './tsconfig.app.json'],
-      tsconfigRootDir: import.meta.dirname,
-    },
-  },
-})
-```
+## 📂 Project Structure
 
-- Replace `tseslint.configs.recommended` to `tseslint.configs.recommendedTypeChecked` or `tseslint.configs.strictTypeChecked`
-- Optionally add `...tseslint.configs.stylisticTypeChecked`
-- Install [eslint-plugin-react](https://github.com/jsx-eslint/eslint-plugin-react) and update the config:
+- `src/components/ScrollSection.tsx`: Core engine for section-based scroll animations.
+- `src/components/ScrollCanvas.tsx`: High-performance canvas renderer for image sequences.
+- `src/components/FinalSection.tsx`: The cinematic outro with specs and background blur.
+- `src/components/CustomCursor.tsx`: Custom GSAP-powered interaction layer.
+- `src/utils/FrameManager.ts`: Asset preloader to ensure zero-lag playback.
 
-```js
-// eslint.config.js
-import react from 'eslint-plugin-react'
+## 🚦 Getting Started
 
-export default tseslint.config({
-  // Set the react version
-  settings: { react: { version: '18.3' } },
-  plugins: {
-    // Add the react plugin
-    react,
-  },
-  rules: {
-    // other rules...
-    // Enable its recommended rules
-    ...react.configs.recommended.rules,
-    ...react.configs['jsx-runtime'].rules,
-  },
-})
-```
+1. **Clone the repository**:
+
+   ```bash
+   git clone https://github.com/S3-333/bmw-m4-product-scroll-experience.git
+   cd bmw-m4-product-scroll-experience
+   ```
+
+2. **Install dependencies**:
+
+   ```bash
+   npm install
+   ```
+
+3. **Run development server**:
+
+   ```bash
+   npm run dev
+   ```
+
+4. **Build for production**:
+   ```bash
+   npm run build
+   ```
+
+## 📸 Final Experience Design
+
+The experience culminates in a dedicated specifications section, featuring:
+
+- **Vertical Video Strip**: Masked loop of the M4 in action.
+- **Interactive Specs**: Staggered reveal of technical data (M Steptronic, Drift Analyzer, etc.).
+- **Immersive Background**: Dynamic `blur` and `vignette` overlays for a focused viewing experience.
+
+---
+
+_Created as a digital showcase for the BMW M4 Competition._
